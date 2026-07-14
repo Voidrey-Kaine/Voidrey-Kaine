@@ -16,7 +16,7 @@
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/-GitHub-0a0908?style=flat-square&logo=github&logoColor=c9cad1&labelColor=0a0908)](https://github.com/Voidrey)
+[![GitHub](https://img.shields.io/badge/-GitHub-0a0908?style=flat-square&logo=github&logoColor=c9cad1&labelColor=0a0908)](https://github.com/Voidrey-Kaine)
 [![Site](https://img.shields.io/badge/-Site-0a0908?style=flat-square&logo=firefox&logoColor=c9cad1&labelColor=0a0908)](#)
 
 <br>
