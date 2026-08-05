@@ -1,26 +1,62 @@
 <div align="center">
+<img src="assets/terminal.svg" width="700" alt="voidrey terminal session"/>
+</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/status-active-7A0E1A?style=for-the-badge&labelColor=0A0A0C" />
+  <img src="https://img.shields.io/badge/philosophy-build_less._build_better.-7B4FD1?style=for-the-badge&labelColor=0A0A0C" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0908,50:8a1538,100:4c1d6b&height=170&section=header&text=VOIDREY&fontColor=e8e6e3&fontSize=46&fontAlignY=36&animation=fadeIn&desc=Engineering.%20Precision.%20Silence.&descAlignY=56&descSize=15&descColor=c9cad1" width="100%" alt="Voidrey">
+---
 
-<br>
+### 🩸 About
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1200&duration=3000&color=B31D47&center=true&vCenter=true&width=460&lines=building+local-first+tools;automating+the+repetitive;shipping+in+the+quiet+hours;precision+over+speed" alt="typing">
+<img src="assets/sigil-transparent.png" width="350" align="right" alt="Voidrey sigil"/>
 
-<br><br>
+Voidrey is an engineering identity built around precision, minimalism, and automation — not a persona, a way of working. Building AI agents, MCP servers, and automation tools on a Linux-first, terminal-driven workflow. No noise, no hype — just architecture.
 
-<img src="assets/sigil.svg" width="150" alt="Voidrey sigil">
+- 🧠 Working across **AI Engineering**, **LLM Systems**, **MCP Servers & Agents**
+- 🛠 Building **CLI tools**, **automation frameworks**, and **developer platforms**
+- ⚙️ Backend systems, infrastructure, APIs & SDKs
+- 🐧 Linux-first, terminal-driven, keyboard-only workflow
+- 📡 Currently expanding an ecosystem of open-source developer tools
 
-<br><br>
+> Precision over speed. Simplicity over cleverness. Automation over repetition.
 
-![](https://skillicons.dev/icons?i=py,ts,rust,bash,linux,neovim,docker,git&theme=dark)
+<br clear="right"/>
 
-<br>
+---
 
-[![GitHub](https://img.shields.io/badge/-GitHub-0a0908?style=flat-square&logo=github&logoColor=c9cad1&labelColor=0a0908)](https://github.com/Voidrey-Kaine)
-[![Site](https://img.shields.io/badge/-Site-0a0908?style=flat-square&logo=firefox&logoColor=c9cad1&labelColor=0a0908)](#)
+### 🖥️ Workspace
 
-<br>
+<p align="center">
+  <img src="https://img.shields.io/badge/OS-Linux-0A0A0C?style=flat-square&logo=archlinux&logoColor=7B4FD1" />
+  <img src="https://img.shields.io/badge/Distro-Arch_Linux-0A0A0C?style=flat-square&logo=archlinux&logoColor=C7C9CC" />
+  <img src="https://img.shields.io/badge/Display-Wayland-0A0A0C?style=flat-square&logo=wayland&logoColor=7B4FD1" />
+  <img src="https://img.shields.io/badge/Terminal-Kitty-0A0A0C?style=flat-square&logo=gnometerminal&logoColor=7A0E1A" />
+  <img src="https://img.shields.io/badge/Editor-Neovim-0A0A0C?style=flat-square&logo=neovim&logoColor=7B4FD1" />
+  <img src="https://img.shields.io/badge/Shell-Bash-0A0A0C?style=flat-square&logo=gnubash&logoColor=C7C9CC" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d6b,50:8a1538,100:0a0908&height=100&section=footer" width="100%" alt="">
+---
+
+### 🧰 Tools & Tech
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,rust,bash,linux,arch,git,docker,neovim,vscode,fastapi,nodejs,postgres,redis&theme=dark&perline=7" />
+</p>
+
+---
+
+### 🌐 Find me at
+
+<p align="center">
+  <a href="https://www.youtube.com/@Voidrey-Kaine"><img src="https://img.shields.io/badge/YouTube-0A0A0C?style=for-the-badge&logo=youtube&logoColor=7A0E1A" /></a>
+  <a href="https://x.com/Voidrey_Kaine"><img src="https://img.shields.io/badge/X-0A0A0C?style=for-the-badge&logo=x&logoColor=C7C9CC" /></a>
+  <a href="https://www.reddit.com/user/Voidrey-Kaine/"><img src="https://img.shields.io/badge/Reddit-0A0A0C?style=for-the-badge&logo=reddit&logoColor=7A0E1A" /></a>
+  <a href="https://www.instagram.com/voidrey_kaine/"><img src="https://img.shields.io/badge/Instagram-0A0A0C?style=for-the-badge&logo=instagram&logoColor=7B4FD1" /></a>
+  <a href="https://www.pinterest.com/Voidrey_Kaine/"><img src="https://img.shields.io/badge/Pinterest-0A0A0C?style=for-the-badge&logo=pinterest&logoColor=7A0E1A" /></a>
+</p>
+
+---
 
 </div>
